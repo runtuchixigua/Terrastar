@@ -10,6 +10,19 @@
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Local editor state
+.cursor/
+.vscode/
+.idea/
+
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/
